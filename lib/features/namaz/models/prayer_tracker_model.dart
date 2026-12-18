@@ -91,28 +91,21 @@ class DailyPrayerRecord {
     );
   }
 
+  /// EXERCISE 1: write this function yourself. Instructions: exercises/01-toggle.md
+  ///
+  /// Returns a new record where the prayer named by [prayerKey] is flipped:
+  /// on becomes off, off becomes on. Everything else stays the same.
+  ///
+  /// The rules (each one has a test in test/exercises/exercise_01_toggle_test.dart):
+  ///   1. Off becomes on, on becomes off.
+  ///   2. Only the named prayer changes. The dateKey stays the same.
+  ///   3. Do not change this record. Return a new one.
+  ///   4. 'FAJR', 'Fajr' and 'fajr' all mean the same prayer.
+  ///   5. 'duha' and 'ishraq' both mean the duha prayer.
+  ///   6. A key that is not a prayer, like 'lunch', changes nothing.
   DailyPrayerRecord toggle(String prayerKey) {
-    switch (prayerKey.toLowerCase()) {
-      case 'fajr':
-        return copyWith(fajr: !fajr);
-      case 'dhuhr':
-        return copyWith(dhuhr: !dhuhr);
-      case 'asr':
-        return copyWith(asr: !asr);
-      case 'maghrib':
-        return copyWith(maghrib: !maghrib);
-      case 'isha':
-        return copyWith(isha: !isha);
-      case 'tahajjud':
-        return copyWith(tahajjud: !tahajjud);
-      case 'duha':
-      case 'ishraq':
-        return copyWith(duha: !duha);
-      case 'witr':
-        return copyWith(witr: !witr);
-      default:
-        return this;
-    }
+    // Delete the line below and write your code here.
+    throw UnimplementedError('Exercise 1: write toggle yourself');
   }
 
   Map<String, dynamic> toMap() {
