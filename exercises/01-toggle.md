@@ -190,10 +190,10 @@ explain a couple of lines. That's practice for the same questions in an intervie
 
 ## My answers
 
-1.
-2.
-3.
-4.
+1. The `prayer.key.lower` to lowercase is there to convert every key to lowercase, obviously, and it is there to prevent any mismatch so that capital keys Asrand lower case asr means the same thing. 
+2. Both cases should return only one thing because these are the same thing in most scholars' deductions. 
+3. I don't fully understand this, but I assume if it checks if the are there any records of fajr being completed by the user. And if the records are there, it returns the records and the count. The copy with fuzzer: true returns the fuzzer counts of the user. 
+4. I think final classes make it so that I can't make changes in the states or data of the class. 
 5.
 6.
 7.

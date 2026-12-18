@@ -105,7 +105,28 @@ class DailyPrayerRecord {
   ///   6. A key that is not a prayer, like 'lunch', changes nothing.
   DailyPrayerRecord toggle(String prayerKey) {
     // Delete the line below and write your code here.
-    throw UnimplementedError('Exercise 1: write toggle yourself');
+    prayerKey = prayerKey.toLowerCase();
+    switch (prayerKey) {
+      case 'fajr':
+        return copyWith(fajr: !fajr);
+      case 'dhuhr':
+        return copyWith(dhuhr: !dhuhr);
+      case 'asr':
+        return copyWith(asr: !asr);
+      case 'maghrib':
+        return copyWith(maghrib: !maghrib);
+      case 'isha':
+        return copyWith(isha: !isha);   
+      case 'tahajjud':
+        return copyWith(tahajjud: !tahajjud);
+      case 'duha':
+      case 'ishraq':
+        return copyWith(duha: !duha);
+      case 'witr':
+        return copyWith(witr: !witr);
+      default:
+        return this;
+    }
   }
 
   Map<String, dynamic> toMap() {
